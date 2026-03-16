@@ -1,8 +1,8 @@
 # ---------------------------
 # CONFIG - EDIT THESE
 # ---------------------------
-$RepoName = "kid-popularity-tracker"          # GitHub repo name
-$Description = "Tracks YouTube kid mentions"  # Repo description
+$RepoName = "your_repo_name_here"          # GitHub repo name
+$Description = "your_description_here"  # Repo description
 $Private = $false                             # $true = private, $false = public
 
 # ---------------------------
